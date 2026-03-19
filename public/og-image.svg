@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="20" x2="1090" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050814"/>
+      <stop offset="0.5" stop-color="#111d42"/>
+      <stop offset="1" stop-color="#2b1d62"/>
+    </linearGradient>
+    <linearGradient id="line" x1="140" y1="90" x2="1080" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#818cf8"/>
+      <stop offset="0.5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="74" y="72" width="1052" height="486" rx="36" fill="#090f26" stroke="#293766"/>
+  <circle cx="1026" cy="148" r="60" fill="#4f46e5" fill-opacity="0.35"/>
+  <circle cx="946" cy="482" r="84" fill="#0ea5e9" fill-opacity="0.28"/>
+
+  <text x="130" y="226" fill="#9aa7cc" font-size="28" font-family="Segoe UI, Arial, sans-serif" letter-spacing="5">HARSH RAJ</text>
+  <text x="130" y="302" fill="#eef2ff" font-size="62" font-weight="700" font-family="Segoe UI, Arial, sans-serif">AI Systems Engineer</text>
+  <text x="130" y="368" fill="#eef2ff" font-size="62" font-weight="700" font-family="Segoe UI, Arial, sans-serif">&amp; Backend Developer</text>
+  <text x="130" y="430" fill="#b4c1ea" font-size="31" font-family="Segoe UI, Arial, sans-serif">RAG • Multi-Agent Workflows • FastAPI • Cloud Deployment</text>
+
+  <rect x="130" y="472" width="420" height="56" rx="14" fill="url(#line)" fill-opacity="0.25" stroke="#798bca"/>
+  <text x="155" y="508" fill="#e9edff" font-size="25" font-family="Segoe UI, Arial, sans-serif">Open to AI / Backend roles - 2026</text>
+</svg>
+

@@ -1,0 +1,138 @@
+@import "../styles/theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  min-height: 100vh;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  border-color: var(--border);
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.32);
+}
+
+.section-heading,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), sans-serif;
+}
+
+.section-heading {
+  @apply text-3xl md:text-4xl font-semibold tracking-tight text-foreground;
+}
+
+.section-subtitle {
+  @apply text-sm uppercase tracking-[0.22em] text-muted-foreground font-medium;
+}
+
+.glass-card {
+  @apply rounded-2xl border border-border bg-card backdrop-blur-xl shadow-[var(--shadow-soft)] transition duration-300;
+}
+
+.glass-card:hover {
+  border-color: rgba(124, 141, 255, 0.35);
+  box-shadow: var(--shadow-strong);
+}
+
+.surface-card {
+  @apply rounded-3xl border border-border bg-card backdrop-blur-2xl shadow-[var(--shadow-strong)];
+}
+
+.pill {
+  @apply inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground;
+}
+
+.button-primary {
+  @apply inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold text-primary-foreground transition hover:-translate-y-0.5;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  box-shadow: var(--shadow-soft);
+}
+
+.button-secondary {
+  @apply inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-3 text-sm font-semibold text-foreground transition hover:-translate-y-0.5;
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, var(--primary), var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.25), transparent);
+}
+
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.16;
+  background-image: var(--hero-grid);
+  background-size: 26px 26px;
+  z-index: -1;
+}
+
+.orbit-item {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: 0 0;
+  animation: orbit-spin 22s linear infinite;
+  animation-delay: var(--delay);
+}
+
+.orbit-chip {
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  box-shadow: var(--shadow-soft);
+  white-space: nowrap;
+}
+
+@keyframes orbit-spin {
+  from {
+    transform: rotate(var(--start)) translateX(var(--radius));
+  }
+  to {
+    transform: rotate(calc(360deg + var(--start))) translateX(var(--radius));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-item {
+    animation: none;
+  }
+}
+
+
